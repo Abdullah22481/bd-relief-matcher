@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+:root {
+  --canvas: #FAFAFA;
+  --structure: #18181B;
+  --primary: #2563EB;
+  --primary-hover: #1D4ED8;
+  --triage-critical: #DC2626;
+  --triage-moderate: #D97706;
+  --triage-resolved: #059669;
+}
+
+@theme inline {
+  --color-canvas: var(--canvas);
+  --color-structure: var(--structure);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-triage-critical: var(--triage-critical);
+  --color-triage-moderate: var(--triage-moderate);
+  --color-triage-resolved: var(--triage-resolved);
+}
+
+body {
+  background: var(--canvas);
+  color: var(--structure);
+  font-family: sans-serif;
+}
+
+/* Fix Leaflet Z-Index */
+.leaflet-container {
+  z-index: 0 !important;
+}
+.leaflet-pane, .leaflet-top, .leaflet-bottom {
+  z-index: 10 !important;
+}
